@@ -12,7 +12,7 @@ import { join } from "node:path";
 import { homedir } from "node:os";
 import { execFileSync } from "node:child_process";
 
-const source = process.argv[2] || join(homedir(), "Developer/ultime-iptv/Notes/app-store/captures");
+const source = process.argv[2] || join(homedir(), "Developer/Ulti/app/Notes/app-store/captures");
 const cible = new URL("../src/assets/captures/", import.meta.url).pathname;
 const largeurs = { appletv: 2560, ipad: 2048, iphone: 1000 };
 const ecartees = ["*/04-fiche-film"];

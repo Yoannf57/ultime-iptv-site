@@ -1,8 +1,8 @@
 # CLAUDE.md — Site de présentation d'Ulti
 
-Ce dépôt (`Yoannf57/ultime-iptv-site`, dossier `~/Developer/ultime-iptv-site`) contient **le site web de présentation**
+Ce dépôt (`Yoannf57/ultime-iptv-site`, dossier `~/Developer/Ulti/site`) contient **le site web de présentation**
 d'Ulti, un lecteur IPTV payant pour iPhone et Apple TV. L'app elle-même est dans un autre dépôt
-(`~/Developer/ultime-iptv`) et ne se touche jamais depuis ici. Les noms de dépôts et de dossiers gardent « ultime » :
+(`~/Developer/Ulti/app`) et ne se touche jamais depuis ici. Les noms de dépôts et de dossiers gardent « ultime » :
 ce sont des noms techniques, invisibles pour les visiteurs.
 
 Dernière mise à jour : 27/11/2026 (**Android sur Google Play** : badge officiel, prix Solo identiques à l'App Store,
@@ -30,7 +30,7 @@ phrases, sans jargon.
 
 ## 1. Règles absolues
 
-1. **Ne jamais modifier `~/Developer/ultime-iptv`** (l'app) ni `~/Developer/ultime-iptv-demo` (dépôt de démonstration).
+1. **Ne jamais modifier `~/Developer/Ulti/app`** (l'app) ni `~/Developer/Ulti/demo` (dépôt de démonstration).
    Une autre session de Claude Code travaille sur l'app en même temps. Lecture seule autorisée, par exemple pour reprendre
    les mots exacts de l'app dans `App/Shared/Resources/Localizable.xcstrings`.
 2. **Ne jamais lancer Xcode, `xcodebuild` ni un simulateur** depuis cette session (le Mac manque de ressources, et les
@@ -237,7 +237,7 @@ une langue.
 3. **Confidentialité** : reprendre le texte du dépôt de démonstration et de `Notes/confidentialite-app-store.md` (lecture
    seule), dans chaque langue.
 3 bis. **Conditions d'utilisation** (`/<pays>/terms/`, ajoutée le 04/11/2026) : le contrat de licence (EULA) d'Ulti,
-   repris de `~/Developer/ultime-iptv/Notes/app-store/contrat-licence.md` (à faire relire par un juriste), dans
+   repris de `~/Developer/Ulti/app/Notes/app-store/contrat-licence.md` (à faire relire par un juriste), dans
    `src/donnees/conditions/fr.json` et `en.json` : version française pour les pages en français, anglaise ailleurs
    (avec « Ce contrat est proposé en anglais. » traduit). Nom et adresse de l'éditeur pris dans `site.config.mjs`
    (informations définitives du 04/11/2026). Adresses données à la session de l'app pour `PremiumView.termsURL` :
@@ -478,7 +478,7 @@ Si l'un de ces points change, Yoann le dira ; en cas de doute, demande-lui plut�
 - [x] S2 — Accueil
 - [x] S3 — Pages obligatoires
 - [ ] S4 — Captures et finitions : **vraies captures faites le 04/11/2026** (`npm run importer-captures` copie et
-  réduit celles de `~/Developer/ultime-iptv/Notes/app-store/captures/`, **dans les 12 langues** depuis le 04/11 au
+  réduit celles de `~/Developer/Ulti/app/Notes/app-store/captures/`, **dans les 12 langues** depuis le 04/11 au
   soir ; `04-fiche-film` écartée car elle montre des photos de vraies personnes ; `ipad/07-films-series` reprise,
   refaite sans la distribution). Une langue sans captures prend les anglaises. Cadres officiels d'Apple pour l'iPhone
   et l'iPad. Reste : image de partage par langue, relecture des traductions.
