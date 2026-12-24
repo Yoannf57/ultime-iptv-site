@@ -524,7 +524,7 @@
       },
       "inclus": {
         "q": "What does Ulti Premium include?",
-        "r": "Movie and series playback (with resume points and every version of a movie), multi-screen, replay, live pause, downloads on iPhone and iPad, iCloud sync, extra adult profiles and subscriptions, the “For you” and “Popular” rows, the Halo and Programme themes, and alternative icons.\n\nIn the free version, you can browse movies and series and open their details; playing them requires Premium."
+        "r": "Movie and series playback (with resume points and every version of a movie), multi-screen, replay, live pause, downloads on iPhone and iPad, iCloud sync, extra adult profiles and subscriptions, the “For you” row, the Halo and Programme themes, and alternative icons.\n\nIn the free version, you can browse movies and series and open their details; playing them requires Premium."
       },
       "soloFamille": {
         "q": "Solo or Family: what’s the difference?",
@@ -597,11 +597,11 @@
       },
       "contacts": {
         "titre": "What the app connects to",
-        "texte": "Ulti only connects to:\n\n• your IPTV provider, to play your channels, movies, series and TV guide. It’s the service you chose: neither the developer nor a partner of the developer;\n• Ulti’s relay (api.ultitv.com, hosted by Cloudflare), to show posters and summaries from The Movie Database (TMDB). It only passes the request on to TMDB and keeps nothing: no logs. The app only sends the title and year of the works shown, and the device’s language and region: no identifier, and nothing you type in search. Images load directly from TMDB (image.tmdb.org);\n• Apple, for Premium purchases and, if you turn it on, for iCloud sync."
+        "texte": "Ulti only connects to:\n\n• your IPTV provider, to play your channels, movies, series and TV guide. It’s the service you chose: neither the developer nor a partner of the developer;\n• Ulti’s relay (api.ultitv.com, hosted by Cloudflare), to fill in posters and summaries your provider doesn’t give. It passes the request on to TVmaze (series) or, when that source is active, to The Movie Database (TMDB). The app only sends the title or number of the works and, for TMDB, the device’s language and region: no login details, and nothing you type in search. The relay keeps no logs; it only keeps the responses, for 7 days at most, with no data about you. Images load directly from the address given by your provider, from TVmaze (static.tvmaze.com) or from TMDB (image.tmdb.org);\n• YouTube, only if you tap “Trailer”, when your provider supplies one: the video opens outside Ulti, in the YouTube app or your browser, under Google’s own policies;\n• Apple, for Premium purchases and, if you turn it on, for iCloud sync."
       },
       "ip": {
         "titre": "Your IP address",
-        "texte": "As with any online service, your IPTV provider, Ulti’s relay, TMDB and Apple receive your device’s IP address when the app connects to them. The relay only uses it for the duration of the request, to limit the number of requests. Ulti keeps no record of it."
+        "texte": "As with any online service, your IPTV provider, Ulti’s relay, TVmaze or TMDB (for images) and Apple receive your device’s IP address when the app connects to them. The relay only uses it for the duration of the request, to limit the number of requests. Ulti keeps no record of it."
       },
       "icloud": {
         "titre": "iCloud sync",
@@ -625,7 +625,7 @@
       },
       "android": {
         "titre": "Ulti on Android (phones, tablets, Android TV)",
-        "texte": "The Android app works just like the iPhone app, without sync: your IPTV subscriptions (server address, username, password or M3U link) are encrypted and stay on your device; they are never sent to Ulti. Premium purchases go through Google Play: Google processes the payment under its own [privacy policy](google-confidentialite), and the app only receives confirmation of the purchase (no payment details); the Google Play billing library may send Google technical information about purchases. To show posters and summaries of movies and series, the app sends the title and year of the work and the device language to Ulti’s relay (api.ultitv.com); the relay queries TMDB, keeps no logs and does not store your IP address. Ulti contains no advertising or analytics tools and collects no personal data. If you have allowed it in your device settings, Google may pass technical crash reports on to the developer (Android vitals). The app’s logs only leave your device if you send them to support yourself."
+        "texte": "The Android app works just like the iPhone app, without sync: your IPTV subscriptions (server address, username, password or M3U link) are encrypted and stay on your device; they are never sent to Ulti. Premium purchases go through Google Play: Google processes the payment under its own [privacy policy](google-confidentialite), and the app only receives confirmation of the purchase (no payment details); the Google Play billing library may send Google technical information about purchases. To show posters and summaries of movies and series, the app sends the title and year of the work and the device language to Ulti’s relay (api.ultitv.com); the relay queries TVmaze or TMDB, keeps no logs and does not store your IP address. Ulti contains no advertising or analytics tools and collects no personal data. If you have allowed it in your device settings, Google may pass technical crash reports on to the developer (Android vitals). The app’s logs only leave your device if you send them to support yourself."
       },
       "plantages": {
         "titre": "Crash reports",
@@ -679,7 +679,7 @@
       },
       "tmdb": {
         "titre": "Movie and series data",
-        "texte": "The posters and summaries shown in the app come from [The Movie Database (TMDB)](tmdb). This product uses the TMDB API but is not endorsed or certified by TMDB."
+        "texte": "Movie and series details come from your subscription. When needed, Ulti completes them with sources credited in Account › About, such as TVmaze (CC BY-SA 4.0) for series. This product uses the TMDB API but is not endorsed or certified by TMDB."
       },
       "contenus": {
         "titre": "Content",

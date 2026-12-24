@@ -524,7 +524,7 @@
       },
       "inclus": {
         "q": "Hvad er med i Ulti Premium?",
-        "r": "Afspilning af film og serier (med genoptagelse og alle versioner af en film), flere skærme, genudsendelser, pause i live-tv, downloads på iPhone og iPad, iCloud-synkronisering, ekstra voksenprofiler og ekstra abonnementer, rækkerne »Til dig« og »Populært«, temaerne Halo og Program og alternative appsymboler.\n\nI gratisversionen kan du gennemse film og serier og åbne deres sider; for at afspille dem kræves Premium."
+        "r": "Afspilning af film og serier (med genoptagelse og alle versioner af en film), flere skærme, genudsendelser, pause i live-tv, downloads på iPhone og iPad, iCloud-synkronisering, ekstra voksenprofiler og ekstra abonnementer, rækken »Til dig«, temaerne Halo og Program og alternative appsymboler.\n\nI gratisversionen kan du gennemse film og serier og åbne deres sider; for at afspille dem kræves Premium."
       },
       "soloFamille": {
         "q": "Solo eller Familie: Hvad er forskellen?",
@@ -597,11 +597,11 @@
       },
       "contacts": {
         "titre": "Hvad appen kontakter",
-        "texte": "Ulti kontakter kun:\n\n• din IPTV-udbyder for at afspille dine kanaler, film, serier og tv‑guide. Det er den tjeneste, du har valgt: Den er hverken udvikleren eller en partner af udvikleren;\n• Ultis relæ (api.ultitv.com, hostet af Cloudflare) for at vise plakater og resuméer fra The Movie Database (TMDB). Det sender kun forespørgslen videre til TMDB og gemmer intet: ingen log. Appen sender kun titel og år for de viste værker samt enhedens sprog og område: ingen loginoplysninger og intet af det, du skriver i søgningen. Billederne hentes direkte fra TMDB (image.tmdb.org);\n• Apple for Premium-køb og, hvis du slår det til, for iCloud-synkronisering."
+        "texte": "Ulti kontakter kun:\n\n• din IPTV-udbyder for at afspille dine kanaler, film, serier og tv‑guide. Det er den tjeneste, du har valgt: Den er hverken udvikleren eller en partner af udvikleren;\n• Ultis relæ (api.ultitv.com, hostet af Cloudflare) for at supplere plakater og resuméer, som din udbyder ikke leverer. Det sender forespørgslen videre til TVmaze (serier) eller, når den kilde er aktiv, til The Movie Database (TMDB). Appen sender kun værkernes titel eller nummer og, til TMDB, enhedens sprog og område: ingen loginoplysninger og intet af det, du skriver i søgningen. Relæet fører ingen log og gemmer kun svarene, højst 7 dage, uden data om dig. Billederne hentes direkte fra den adresse, din udbyder angiver, fra TVmaze (static.tvmaze.com) eller fra TMDB (image.tmdb.org);\n• YouTube, kun hvis du trykker på »Trailer«, når din udbyder angiver en: Videoen åbnes uden for Ulti, i YouTube-appen eller din browser, efter Googles regler;\n• Apple for Premium-køb og, hvis du slår det til, for iCloud-synkronisering."
       },
       "ip": {
         "titre": "Din IP-adresse",
-        "texte": "Som ved alle onlinetjenester modtager din IPTV-udbyder, Ultis relæ, TMDB og Apple din enheds IP-adresse, når appen kontakter dem. Relæet bruger den kun, mens forespørgslen står på, for at begrænse antallet af forespørgsler. Ulti gemmer intet af den."
+        "texte": "Som ved alle onlinetjenester modtager din IPTV-udbyder, Ultis relæ, TVmaze eller TMDB (for billederne) og Apple din enheds IP-adresse, når appen kontakter dem. Relæet bruger den kun, mens forespørgslen står på, for at begrænse antallet af forespørgsler. Ulti gemmer intet af den."
       },
       "icloud": {
         "titre": "iCloud-synkronisering",
@@ -625,7 +625,7 @@
       },
       "android": {
         "titre": "Ulti på Android (telefoner, tablets, Android TV)",
-        "texte": "Android-appen fungerer ligesom på iPhone, uden synkronisering: Dine IPTV-abonnementer (serveradresse, brugernavn, adgangskode eller M3U-link) krypteres og bliver på din enhed; de sendes aldrig til Ulti. Premium-køb går gennem Google Play: Google behandler betalingen efter sin egen [privatlivspolitik](google-confidentialite), og appen modtager kun bekræftelsen af købet (ingen betalingsoplysninger); Google Plays købsbibliotek kan sende tekniske oplysninger om køb til Google. For at vise plakater og resuméer af film og serier sender appen værkets titel og år samt enhedens sprog til Ultis relæ (api.ultitv.com); relæet spørger TMDB, fører ingen log og gemmer ikke din IP-adresse. Ulti indeholder hverken reklamer eller analyseværktøjer og indsamler ingen personoplysninger. Hvis du har tilladt det i enhedens indstillinger, kan Google videregive tekniske nedbrudsrapporter til udvikleren (Android vitals). Appens logfiler forlader kun din enhed, hvis du selv sender dem til support."
+        "texte": "Android-appen fungerer ligesom på iPhone, uden synkronisering: Dine IPTV-abonnementer (serveradresse, brugernavn, adgangskode eller M3U-link) krypteres og bliver på din enhed; de sendes aldrig til Ulti. Premium-køb går gennem Google Play: Google behandler betalingen efter sin egen [privatlivspolitik](google-confidentialite), og appen modtager kun bekræftelsen af købet (ingen betalingsoplysninger); Google Plays købsbibliotek kan sende tekniske oplysninger om køb til Google. For at vise plakater og resuméer af film og serier sender appen værkets titel og år samt enhedens sprog til Ultis relæ (api.ultitv.com); relæet spørger TVmaze eller TMDB, fører ingen log og gemmer ikke din IP-adresse. Ulti indeholder hverken reklamer eller analyseværktøjer og indsamler ingen personoplysninger. Hvis du har tilladt det i enhedens indstillinger, kan Google videregive tekniske nedbrudsrapporter til udvikleren (Android vitals). Appens logfiler forlader kun din enhed, hvis du selv sender dem til support."
       },
       "plantages": {
         "titre": "Nedbrudsrapporter",
@@ -679,7 +679,7 @@
       },
       "tmdb": {
         "titre": "Data om film og serier",
-        "texte": "Plakaterne og resuméerne i appen kommer fra [The Movie Database (TMDB)](tmdb). Dette produkt bruger TMDB’s API, men er ikke godkendt eller certificeret af TMDB."
+        "texte": "Oplysningerne om film og serier kommer fra dit abonnement. Efter behov supplerer Ulti med kilder, der er angivet under Konto › Om, f.eks. TVmaze (CC BY-SA 4.0) til serier. Dette produkt bruger TMDB’s API, men er ikke godkendt eller certificeret af TMDB."
       },
       "contenus": {
         "titre": "Indhold",

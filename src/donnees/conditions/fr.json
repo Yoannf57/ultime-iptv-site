@@ -44,7 +44,7 @@
     },
     {
       "titre": "11. Services tiers",
-      "texte": "Ulti utilise The Movie Database (TMDB) pour enrichir les fiches de films et de séries (« This product uses the TMDB API but is not endorsed or certified by TMDB »), par l’intermédiaire d’un relais de l’Éditeur qui ne conserve aucune donnée personnelle. Vous devez respecter les conditions des services tiers que vous utilisez avec Ulti, notamment celles de votre fournisseur IPTV."
+      "texte": "Les fiches de films et de séries viennent de votre fournisseur. Ulti peut les compléter par des services tiers, au moyen d’un relais de l’Éditeur qui ne conserve aucune donnée personnelle : TVmaze (tvmaze.com, données sous licence CC BY-SA 4.0) et, lorsque cette source est active, The Movie Database (« This product uses the TMDB API but is not endorsed or certified by TMDB »). Les sources utilisées sont citées dans Compte › À propos. Une bande-annonce indiquée par votre fournisseur s’ouvre dans YouTube, selon les conditions de YouTube. Vous devez respecter les conditions des services tiers que vous utilisez avec Ulti, notamment celles de votre fournisseur IPTV."
     },
     {
       "titre": "12. Données personnelles",
@@ -82,7 +82,7 @@
       "Bibliothèque",
       "Licence"
     ],
-    "services": "Données des films et séries : **The Movie Database (TMDB)** (affiches, fonds, résumés). « This product uses the TMDB API but is not endorsed or certified by TMDB. »",
+    "services": "Données des films et séries : **TVmaze** (tvmaze.com, CC BY-SA 4.0 : résumés, images et épisodes des séries) et **The Movie Database (TMDB)** (affiches, fonds, résumés). « This product uses the TMDB API but is not endorsed or certified by TMDB. »",
     "bibliotheques": [
       [
         "VLCKit 3.7.3 (MobileVLCKit, TVVLCKit), © VideoLAN",

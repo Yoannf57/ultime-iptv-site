@@ -524,7 +524,7 @@
       },
       "inclus": {
         "q": "Cosa include Ulti Premium?",
-        "r": "La riproduzione di film e serie (con la ripresa e tutte le versioni di un film), il multischermo, il replay, la pausa della diretta, i download su iPhone e iPad, la sincronizzazione iCloud, i profili per adulti e gli abbonamenti aggiuntivi, le righe «Per te» e «Popolari», i temi Halo e Programma e le icone alternative.\n\nNella versione gratuita puoi sfogliare film e serie e aprire le loro schede; per riprodurli serve Premium."
+        "r": "La riproduzione di film e serie (con la ripresa e tutte le versioni di un film), il multischermo, il replay, la pausa della diretta, i download su iPhone e iPad, la sincronizzazione iCloud, i profili per adulti e gli abbonamenti aggiuntivi, la riga «Per te», i temi Halo e Programma e le icone alternative.\n\nNella versione gratuita puoi sfogliare film e serie e aprire le loro schede; per riprodurli serve Premium."
       },
       "soloFamille": {
         "q": "Solo o Famiglia: che differenza c’è?",
@@ -597,11 +597,11 @@
       },
       "contacts": {
         "titre": "Con chi si collega l’app",
-        "texte": "Ulti si collega solo con:\n\n• il tuo fornitore IPTV, per riprodurre i tuoi canali, film, serie e la guida TV. È il servizio che hai scelto tu: non è lo sviluppatore né un partner dello sviluppatore;\n• il relay di Ulti (api.ultitv.com, ospitato da Cloudflare), per mostrare locandine e trame di The Movie Database (TMDB). Si limita a inoltrare la richiesta a TMDB e non conserva nulla: nessun registro. L’app invia solo il titolo e l’anno delle opere mostrate, oltre alla lingua e alla regione del dispositivo: nessuna credenziale, e niente di ciò che scrivi nella ricerca. Le immagini vengono caricate direttamente da TMDB (image.tmdb.org);\n• Apple, per gli acquisti Premium e, se la attivi, per la sincronizzazione iCloud."
+        "texte": "Ulti si collega solo con:\n\n• il tuo fornitore IPTV, per riprodurre i tuoi canali, film, serie e la guida TV. È il servizio che hai scelto tu: non è lo sviluppatore né un partner dello sviluppatore;\n• il relay di Ulti (api.ultitv.com, ospitato da Cloudflare), per completare locandine e trame che il tuo fornitore non dà. Inoltra la richiesta a TVmaze (serie) o, quando questa fonte è attiva, a The Movie Database (TMDB). L’app invia solo il titolo o il numero delle opere e, per TMDB, la lingua e la regione del dispositivo: nessuna credenziale, e niente di ciò che scrivi nella ricerca. Il relay non tiene alcun registro; conserva solo le risposte, per 7 giorni al massimo, senza dati su di te. Le immagini vengono caricate direttamente dall’indirizzo dato dal tuo fornitore, da TVmaze (static.tvmaze.com) o da TMDB (image.tmdb.org);\n• YouTube, solo se tocchi «Trailer», quando il tuo fornitore ne indica uno: il video si apre fuori da Ulti, nell’app YouTube o nel browser, secondo le regole di Google;\n• Apple, per gli acquisti Premium e, se la attivi, per la sincronizzazione iCloud."
       },
       "ip": {
         "titre": "Il tuo indirizzo IP",
-        "texte": "Come per qualsiasi servizio online, il tuo fornitore IPTV, il relay di Ulti, TMDB e Apple ricevono l’indirizzo IP del tuo dispositivo quando l’app si collega con loro. Il relay lo usa solo per la durata della richiesta, per limitare il numero di richieste. Ulti non ne conserva traccia."
+        "texte": "Come per qualsiasi servizio online, il tuo fornitore IPTV, il relay di Ulti, TVmaze o TMDB (per le immagini) e Apple ricevono l’indirizzo IP del tuo dispositivo quando l’app si collega con loro. Il relay lo usa solo per la durata della richiesta, per limitare il numero di richieste. Ulti non ne conserva traccia."
       },
       "icloud": {
         "titre": "Sincronizzazione iCloud",
@@ -625,7 +625,7 @@
       },
       "android": {
         "titre": "Ulti su Android (smartphone, tablet, Android TV)",
-        "texte": "L’app Android funziona come su iPhone, senza sincronizzazione: i tuoi abbonamenti IPTV (indirizzo del server, nome utente, password o link M3U) sono cifrati e restano sul tuo dispositivo; non vengono mai inviati a Ulti. Gli acquisti Premium passano da Google Play: Google gestisce il pagamento secondo la propria [informativa sulla privacy](google-confidentialite), e l’app riceve solo la conferma dell’acquisto (nessun dato di pagamento); la libreria di acquisto di Google Play può inviare a Google informazioni tecniche sugli acquisti. Per mostrare locandine e trame di film e serie, l’app invia al relay di Ulti (api.ultitv.com) il titolo e l’anno dell’opera e la lingua del dispositivo; il relay interroga TMDB, non tiene alcun registro e non memorizza il tuo indirizzo IP. Ulti non contiene pubblicità né strumenti di misurazione dell’audience, e non raccoglie alcun dato personale. Se l’hai consentito nelle impostazioni del dispositivo, Google può trasmettere allo sviluppatore rapporti tecnici sugli arresti anomali (Android vitals). I registri dell’app lasciano il tuo dispositivo solo se li invii tu stesso all’assistenza."
+        "texte": "L’app Android funziona come su iPhone, senza sincronizzazione: i tuoi abbonamenti IPTV (indirizzo del server, nome utente, password o link M3U) sono cifrati e restano sul tuo dispositivo; non vengono mai inviati a Ulti. Gli acquisti Premium passano da Google Play: Google gestisce il pagamento secondo la propria [informativa sulla privacy](google-confidentialite), e l’app riceve solo la conferma dell’acquisto (nessun dato di pagamento); la libreria di acquisto di Google Play può inviare a Google informazioni tecniche sugli acquisti. Per mostrare locandine e trame di film e serie, l’app invia al relay di Ulti (api.ultitv.com) il titolo e l’anno dell’opera e la lingua del dispositivo; il relay interroga TVmaze o TMDB, non tiene alcun registro e non memorizza il tuo indirizzo IP. Ulti non contiene pubblicità né strumenti di misurazione dell’audience, e non raccoglie alcun dato personale. Se l’hai consentito nelle impostazioni del dispositivo, Google può trasmettere allo sviluppatore rapporti tecnici sugli arresti anomali (Android vitals). I registri dell’app lasciano il tuo dispositivo solo se li invii tu stesso all’assistenza."
       },
       "plantages": {
         "titre": "Segnalazioni dei crash",
@@ -679,7 +679,7 @@
       },
       "tmdb": {
         "titre": "Dati di film e serie",
-        "texte": "Le locandine e le trame mostrate nell’app provengono da [The Movie Database (TMDB)](tmdb). Questo prodotto utilizza l’API di TMDB ma non è approvato né certificato da TMDB."
+        "texte": "Le informazioni su film e serie provengono dal tuo abbonamento. Se serve, Ulti le completa con fonti citate in Account › Informazioni, come TVmaze (CC BY-SA 4.0) per le serie. Questo prodotto utilizza l’API di TMDB ma non è approvato né certificato da TMDB."
       },
       "contenus": {
         "titre": "Contenuti",

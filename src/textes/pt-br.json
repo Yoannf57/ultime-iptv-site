@@ -524,7 +524,7 @@
       },
       "inclus": {
         "q": "O que o Ulti Premium inclui?",
-        "r": "A reprodução de filmes e séries (com a retomada e todas as versões de um filme), multitela, replay, pausar a TV ao vivo, downloads no iPhone e iPad, sincronização com o iCloud, perfis adultos e assinaturas adicionais, as fileiras “Para você” e “Populares”, os temas Halo e Programação e ícones alternativos.\n\nNa versão gratuita, você pode explorar os filmes e séries e abrir suas páginas; para assisti-los, é preciso ter o Premium."
+        "r": "A reprodução de filmes e séries (com a retomada e todas as versões de um filme), multitela, replay, pausar a TV ao vivo, downloads no iPhone e iPad, sincronização com o iCloud, perfis adultos e assinaturas adicionais, a fileira “Para você”, os temas Halo e Programação e ícones alternativos.\n\nNa versão gratuita, você pode explorar os filmes e séries e abrir suas páginas; para assisti-los, é preciso ter o Premium."
       },
       "soloFamille": {
         "q": "Individual ou Família: qual a diferença?",
@@ -597,11 +597,11 @@
       },
       "contacts": {
         "titre": "Com quem o app se conecta",
-        "texte": "O Ulti só se conecta com:\n\n• seu provedor IPTV, para reproduzir seus canais, filmes, séries e o guia de TV. É o serviço que você escolheu: não é o desenvolvedor nem um parceiro do desenvolvedor;\n• o relay do Ulti (api.ultitv.com, hospedado pela Cloudflare), para mostrar pôsteres e sinopses do The Movie Database (TMDB). Ele só repassa o pedido ao TMDB e não guarda nada: nenhum registro. O app envia só o título e o ano das obras exibidas, além do idioma e da região do dispositivo: nenhum dado de acesso, e nada do que você digita na busca. As imagens são carregadas diretamente do TMDB (image.tmdb.org);\n• Apple, para as compras do Premium e, se você ativar, para a sincronização com o iCloud."
+        "texte": "O Ulti só se conecta com:\n\n• seu provedor IPTV, para reproduzir seus canais, filmes, séries e o guia de TV. É o serviço que você escolheu: não é o desenvolvedor nem um parceiro do desenvolvedor;\n• o relay do Ulti (api.ultitv.com, hospedado pela Cloudflare), para completar pôsteres e sinopses que seu provedor não fornece. Ele repassa o pedido ao TVmaze (séries) ou, quando essa fonte está ativa, ao The Movie Database (TMDB). O app envia só o título ou o número das obras e, para o TMDB, o idioma e a região do dispositivo: nenhum dado de acesso, e nada do que você digita na busca. O relay não mantém nenhum registro; guarda só as respostas, por 7 dias no máximo, sem dados sobre você. As imagens são carregadas diretamente do endereço dado pelo seu provedor, do TVmaze (static.tvmaze.com) ou do TMDB (image.tmdb.org);\n• o YouTube, só se você tocar em “Trailer”, quando seu provedor indicar um: o vídeo abre fora do Ulti, no app do YouTube ou no navegador, segundo as regras do Google;\n• Apple, para as compras do Premium e, se você ativar, para a sincronização com o iCloud."
       },
       "ip": {
         "titre": "Seu endereço IP",
-        "texte": "Como em qualquer serviço on-line, seu provedor IPTV, o relay do Ulti, o TMDB e a Apple recebem o endereço IP do seu dispositivo quando o app se conecta com eles. O relay só o usa durante o pedido, para limitar o número de pedidos. O Ulti não guarda nenhum registro dele."
+        "texte": "Como em qualquer serviço on-line, seu provedor IPTV, o relay do Ulti, o TVmaze ou o TMDB (para as imagens) e a Apple recebem o endereço IP do seu dispositivo quando o app se conecta com eles. O relay só o usa durante o pedido, para limitar o número de pedidos. O Ulti não guarda nenhum registro dele."
       },
       "icloud": {
         "titre": "Sincronização com o iCloud",
@@ -625,7 +625,7 @@
       },
       "android": {
         "titre": "Ulti no Android (celulares, tablets, Android TV)",
-        "texte": "O app para Android funciona como no iPhone, sem sincronização: suas assinaturas IPTV (endereço do servidor, nome de usuário, senha ou link M3U) são criptografadas e ficam no seu dispositivo; elas nunca são enviadas ao Ulti. As compras do Premium passam pelo Google Play: o Google processa o pagamento segundo a própria [política de privacidade](google-confidentialite), e o app só recebe a confirmação da compra (nenhum dado bancário); a biblioteca de compras do Google Play pode enviar ao Google informações técnicas sobre as compras. Para mostrar pôsteres e sinopses de filmes e séries, o app envia ao relay do Ulti (api.ultitv.com) o título e o ano da obra e o idioma do dispositivo; o relay consulta o TMDB, não guarda nenhum registro e não armazena o seu endereço IP. O Ulti não tem publicidade nem ferramentas de medição de audiência, e não coleta nenhum dado pessoal. Se você permitiu nos ajustes do dispositivo, o Google pode repassar ao desenvolvedor relatórios técnicos de falhas (Android vitals). Os registros do app só saem do seu dispositivo se você mesmo enviá-los ao suporte."
+        "texte": "O app para Android funciona como no iPhone, sem sincronização: suas assinaturas IPTV (endereço do servidor, nome de usuário, senha ou link M3U) são criptografadas e ficam no seu dispositivo; elas nunca são enviadas ao Ulti. As compras do Premium passam pelo Google Play: o Google processa o pagamento segundo a própria [política de privacidade](google-confidentialite), e o app só recebe a confirmação da compra (nenhum dado bancário); a biblioteca de compras do Google Play pode enviar ao Google informações técnicas sobre as compras. Para mostrar pôsteres e sinopses de filmes e séries, o app envia ao relay do Ulti (api.ultitv.com) o título e o ano da obra e o idioma do dispositivo; o relay consulta o TVmaze ou o TMDB, não guarda nenhum registro e não armazena o seu endereço IP. O Ulti não tem publicidade nem ferramentas de medição de audiência, e não coleta nenhum dado pessoal. Se você permitiu nos ajustes do dispositivo, o Google pode repassar ao desenvolvedor relatórios técnicos de falhas (Android vitals). Os registros do app só saem do seu dispositivo se você mesmo enviá-los ao suporte."
       },
       "plantages": {
         "titre": "Relatórios de falhas",
@@ -679,7 +679,7 @@
       },
       "tmdb": {
         "titre": "Dados de filmes e séries",
-        "texte": "Os pôsteres e sinopses exibidos no app vêm do [The Movie Database (TMDB)](tmdb). Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB."
+        "texte": "As informações de filmes e séries vêm da sua assinatura. Quando necessário, o Ulti as completa com fontes citadas em Conta › Sobre, como o TVmaze (CC BY-SA 4.0) para séries. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB."
       },
       "contenus": {
         "titre": "Conteúdos",
